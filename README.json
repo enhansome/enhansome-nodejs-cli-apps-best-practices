@@ -15,11 +15,11 @@
             "id": 2206953,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T04:57:07Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-02T08:08:45Z",
+            "open_issues": 7,
             "owner": "tj",
             "repo": "commander.js",
-            "stars": 28476,
+            "stars": 28481,
             "topics": []
           },
           "first_seen": "2026-08-29T01:08:16.218Z"
@@ -40,7 +40,7 @@
             "open_issues": 201,
             "owner": "yargs",
             "repo": "yargs",
-            "stars": 11508,
+            "stars": 11510,
             "topics": []
           },
           "first_seen": "2026-08-29T01:08:16.218Z"
@@ -97,7 +97,7 @@
                 "open_issues": 201,
                 "owner": "yargs",
                 "repo": "yargs",
-                "stars": 11508,
+                "stars": 11510,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:16.218Z"
@@ -169,11 +169,11 @@
                 "id": 117152902,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-04T14:26:37Z",
+                "last_commit": "2026-12-02T08:31:34Z",
                 "open_issues": 23,
                 "owner": "oclif",
                 "repo": "oclif",
-                "stars": 9612,
+                "stars": 9616,
                 "topics": [
                   "cli",
                   "nodejs",
@@ -199,7 +199,7 @@
                 "open_issues": 201,
                 "owner": "yargs",
                 "repo": "yargs",
-                "stars": 11508,
+                "stars": 11510,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:16.218Z"
@@ -216,11 +216,11 @@
                 "id": 10114077,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T03:49:30Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-02T00:38:15Z",
+                "open_issues": 19,
                 "owner": "SBoudrias",
                 "repo": "Inquirer.js",
-                "stars": 21642,
+                "stars": 21644,
                 "topics": [
                   "cli",
                   "command-line",
@@ -250,7 +250,7 @@
                 "open_issues": 30,
                 "owner": "vadimdemedes",
                 "repo": "ink",
-                "stars": 40345,
+                "stars": 40353,
                 "topics": [
                   "cli",
                   "command-line",
@@ -380,8 +380,8 @@
                 "id": 461322233,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-26T00:41:17Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-02T14:05:37Z",
+                "open_issues": 2,
                 "owner": "vue-terminal",
                 "repo": "vue-termui",
                 "stars": 985,
@@ -407,10 +407,10 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-30T23:42:46Z",
-                "open_issues": 96,
+                "open_issues": 86,
                 "owner": "bombshell-dev",
                 "repo": "clack",
-                "stars": 8154,
+                "stars": 8158,
                 "topics": [
                   "cli",
                   "command-line",
@@ -467,11 +467,11 @@
                 "id": 515619101,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:48:18Z",
-                "open_issues": 181,
+                "last_commit": "2026-12-02T11:10:04Z",
+                "open_issues": 183,
                 "owner": "charmbracelet",
                 "repo": "vhs",
-                "stars": 21472,
+                "stars": 21493,
                 "topics": [
                   "ascii",
                   "cli",
@@ -497,11 +497,11 @@
                 "id": 515619101,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:48:18Z",
-                "open_issues": 181,
+                "last_commit": "2026-12-02T11:10:04Z",
+                "open_issues": 183,
                 "owner": "charmbracelet",
                 "repo": "vhs",
-                "stars": 21472,
+                "stars": 21493,
                 "topics": [
                   "ascii",
                   "cli",
@@ -567,7 +567,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:53:02.768Z",
+    "last_updated": "2026-12-02T14:35:03.792Z",
     "original_repository_info": {
       "archived": false,
       "description": "The largest Node.js CLI Apps best practices list ✨",
